@@ -47,7 +47,7 @@ let
     pname = "weft";
     inherit version src;
 
-    cargoHash = "sha256-TfWwetTyxhzFYXDn0bE8ysBupNxV9mP6BGquBagfzsY=";
+    cargoHash = "sha256-2icAGoEETqNS/T4yf/dQkb3bNd87eY55CyhKyNy+DPc=";
 
     cargoBuildFlags = [
       "--workspace"
