@@ -8,14 +8,14 @@
       system = "x86_64-linux";
       pkgs = import nixpkgs { inherit system; };
 
-      version = "26.12.1";
+      version = "26.12.2";
 
       src = pkgs.fetchFromGitHub {
         name = "weft-${version}-source";
         owner = "Weft-Rust";
         repo = "Weft";
         rev = "v${version}";
-        hash = "sha256-q9AozQ7NznpyvzxomQuzY+0k/9IiB76uBatJdTcgc3s=";
+        hash = "sha256-vWGrOQIwbAcTOoSW6QI2tzIeXZ/hZG6AnGenJR6QwyA=";
       };
 
       weft = pkgs.callPackage ./package.nix {
